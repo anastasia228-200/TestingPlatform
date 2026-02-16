@@ -1,0 +1,12 @@
+C:\Users\omnip\Downloads\TestingPlatform_COMPLETE_ALL_Lessons_1-34\TestingPlatform\TestingPlatform.Domain\bin\Debug\net8.0\TestingPlatform.Domain.deps.json
+C:\Users\omnip\Downloads\TestingPlatform_COMPLETE_ALL_Lessons_1-34\TestingPlatform\TestingPlatform.Domain\bin\Debug\net8.0\TestingPlatform.Domain.dll
+C:\Users\omnip\Downloads\TestingPlatform_COMPLETE_ALL_Lessons_1-34\TestingPlatform\TestingPlatform.Domain\bin\Debug\net8.0\TestingPlatform.Domain.pdb
+C:\Users\omnip\Downloads\TestingPlatform_COMPLETE_ALL_Lessons_1-34\TestingPlatform\TestingPlatform.Domain\obj\Debug\net8.0\TestingPlatform.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\omnip\Downloads\TestingPlatform_COMPLETE_ALL_Lessons_1-34\TestingPlatform\TestingPlatform.Domain\obj\Debug\net8.0\TestingPlatform.Domain.AssemblyInfoInputs.cache
+C:\Users\omnip\Downloads\TestingPlatform_COMPLETE_ALL_Lessons_1-34\TestingPlatform\TestingPlatform.Domain\obj\Debug\net8.0\TestingPlatform.Domain.AssemblyInfo.cs
+C:\Users\omnip\Downloads\TestingPlatform_COMPLETE_ALL_Lessons_1-34\TestingPlatform\TestingPlatform.Domain\obj\Debug\net8.0\TestingPlatform.Domain.csproj.CoreCompileInputs.cache
+C:\Users\omnip\Downloads\TestingPlatform_COMPLETE_ALL_Lessons_1-34\TestingPlatform\TestingPlatform.Domain\obj\Debug\net8.0\TestingPlatform.Domain.dll
+C:\Users\omnip\Downloads\TestingPlatform_COMPLETE_ALL_Lessons_1-34\TestingPlatform\TestingPlatform.Domain\obj\Debug\net8.0\refint\TestingPlatform.Domain.dll
+C:\Users\omnip\Downloads\TestingPlatform_COMPLETE_ALL_Lessons_1-34\TestingPlatform\TestingPlatform.Domain\obj\Debug\net8.0\TestingPlatform.Domain.pdb
+C:\Users\omnip\Downloads\TestingPlatform_COMPLETE_ALL_Lessons_1-34\TestingPlatform\TestingPlatform.Domain\obj\Debug\net8.0\ref\TestingPlatform.Domain.dll
+C:\Users\omnip\Downloads\TestingPlatform_COMPLETE_ALL_Lessons_1-34\TestingPlatform\TestingPlatform.Domain\obj\Debug\net8.0\TestingPlatform.Domain.csproj.AssemblyReference.cache
